@@ -1,0 +1,42 @@
+# Virtual Environments
+venv311/
+venv/
+backend/venv311/
+env/
+.env
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Keras/TensorFlow models and logs
+*.keras
+logs/
+*.h5
+*.hdf5
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Vite dist
+frontend/dist/
